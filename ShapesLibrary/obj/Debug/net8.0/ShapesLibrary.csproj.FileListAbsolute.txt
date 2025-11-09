@@ -1,0 +1,11 @@
+C:\Users\ASUS\RiderProjects\ShapesUnitTests\ShapesLibrary\bin\Debug\net8.0\ShapesLibrary.deps.json
+C:\Users\ASUS\RiderProjects\ShapesUnitTests\ShapesLibrary\bin\Debug\net8.0\ShapesLibrary.dll
+C:\Users\ASUS\RiderProjects\ShapesUnitTests\ShapesLibrary\bin\Debug\net8.0\ShapesLibrary.pdb
+C:\Users\ASUS\RiderProjects\ShapesUnitTests\ShapesLibrary\obj\Debug\net8.0\ShapesLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\RiderProjects\ShapesUnitTests\ShapesLibrary\obj\Debug\net8.0\ShapesLibrary.AssemblyInfoInputs.cache
+C:\Users\ASUS\RiderProjects\ShapesUnitTests\ShapesLibrary\obj\Debug\net8.0\ShapesLibrary.AssemblyInfo.cs
+C:\Users\ASUS\RiderProjects\ShapesUnitTests\ShapesLibrary\obj\Debug\net8.0\ShapesLibrary.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\RiderProjects\ShapesUnitTests\ShapesLibrary\obj\Debug\net8.0\ShapesLibrary.dll
+C:\Users\ASUS\RiderProjects\ShapesUnitTests\ShapesLibrary\obj\Debug\net8.0\refint\ShapesLibrary.dll
+C:\Users\ASUS\RiderProjects\ShapesUnitTests\ShapesLibrary\obj\Debug\net8.0\ShapesLibrary.pdb
+C:\Users\ASUS\RiderProjects\ShapesUnitTests\ShapesLibrary\obj\Debug\net8.0\ref\ShapesLibrary.dll

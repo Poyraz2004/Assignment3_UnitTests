@@ -1,0 +1,9 @@
+﻿<wpf:ResourceDictionary xml:space="preserve" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:s="clr-namespace:System;assembly=mscorlib" xmlns:ss="urn:shemas-jetbrains-com:settings-storage-xaml" xmlns:wpf="http://schemas.microsoft.com/winfx/2006/xaml/presentation">
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=b17a3efb_002D1cc4_002D4d7e_002D91a7_002D8e80a1d753ff/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" IsActive="True" Name="Tests" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
+  &lt;TestAncestor&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::9F18C55A-EAED-438A-B6E1-0F5D8616D5A4::net8.0::Tut2_s20123_Tests.Tests&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::27699010-D68D-4AC2-B396-1CCF485FD56C::net8.0::CalculatorTests.Tests&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::9F18C55A-EAED-438A-B6E1-0F5D8616D5A4::net8.0::Tut2_s29979_Tests.Tests.TestRectangleCalculateVolume&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::9F18C55A-EAED-438A-B6E1-0F5D8616D5A4::net8.0::ShapesTests.Tests&lt;/TestId&gt;&#xD;
+  &lt;/TestAncestor&gt;&#xD;
+&lt;/SessionState&gt;</s:String></wpf:ResourceDictionary>
